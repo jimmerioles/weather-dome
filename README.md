@@ -3,7 +3,7 @@
 A cover prototype: a glass cloche over a miniature landscape, a brass dial, and
 four skies. Turn the dial, change the weather, and the work changes with it.
 
-**Live:** <https://jimmerioles.github.io/weather-dome/>
+**Live:** <https://jimmerioles.com/weather-dome/>
 
 ![The Weather Dome preview](./preview.webp)
 
